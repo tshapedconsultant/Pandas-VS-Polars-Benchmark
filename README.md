@@ -1,6 +1,12 @@
 # 🚀 Rigorous Pandas vs. Polars Performance & Reliability Benchmark (V3)
 
+[![GitHub](https://img.shields.io/badge/GitHub-tshapedconsultant-blue)](https://github.com/tshapedconsultant/Pandas-VS-Polars-Benchmark)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+
 A statistically rigorous benchmark comparing **Pandas** and **Polars** for high-performance data processing, evaluating the trade-offs between speed and reliability for production deployment.
+
+**Repository**: [https://github.com/tshapedconsultant/Pandas-VS-Polars-Benchmark](https://github.com/tshapedconsultant/Pandas-VS-Polars-Benchmark)
 
 ## 📊 Key Results
 
@@ -183,8 +189,8 @@ This approach provides a **fair, apples-to-apples comparison** of core data proc
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/PandasvsPolars.git
-cd PandasvsPolars
+git clone https://github.com/tshapedconsultant/Pandas-VS-Polars-Benchmark.git
+cd Pandas-VS-Polars-Benchmark
 
 # Install dependencies (recommended)
 pip install -r requirements.txt
@@ -431,5 +437,12 @@ For questions, issues, or contributions:
 ---
 
 **Note**: This benchmark focuses on core data transformation performance. For comprehensive data cleaning benchmarks, consider separate evaluation criteria tailored to your specific cleaning requirements.
+
+## 👤 Author
+
+**T-Shaped Consultant**
+
+- GitHub: [@tshapedconsultant](https://github.com/tshapedconsultant)
+- Repository: [PandasvsPolars](https://github.com/tshapedconsultant/PandasvsPolars)
 
 **Last Updated**: November 2025

@@ -47,10 +47,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/PandasvsPolars"
-Documentation = "https://github.com/yourusername/PandasvsPolars#readme"
-Repository = "https://github.com/yourusername/PandasvsPolars"
-Issues = "https://github.com/yourusername/PandasvsPolars/issues"
+Homepage = "https://github.com/tshapedconsultant/Pandas-VS-Polars-Benchmark"
+Documentation = "https://github.com/tshapedconsultant/Pandas-VS-Polars-Benchmark#readme"
+Repository = "https://github.com/tshapedconsultant/Pandas-VS-Polars-Benchmark"
+Issues = "https://github.com/tshapedconsultant/Pandas-VS-Polars-Benchmark/issues"
 
 [tool.setuptools]
 packages = []
