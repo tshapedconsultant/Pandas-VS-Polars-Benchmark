@@ -443,6 +443,6 @@ For questions, issues, or contributions:
 **T-Shaped Consultant**
 
 - GitHub: [@tshapedconsultant](https://github.com/tshapedconsultant)
-- Repository: [PandasvsPolars](https://github.com/tshapedconsultant/PandasvsPolars)
+- Repository: [Pandas-VS-Polars-Benchmark](https://github.com/tshapedconsultant/Pandas-VS-Polars-Benchmark)
 
 **Last Updated**: November 2025
